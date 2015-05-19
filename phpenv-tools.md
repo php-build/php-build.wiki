@@ -1,0 +1,4 @@
+- [phpenv-installer](https://github.com/rogeriopradoj/phpenv-installer) : installs CHH/phpenv + php-build and other tools in a row
+- [CHH/phpenv](https://github.com/CHH/phpenv) : phpenv as a wrapper to rbenv
+- [rogeriopradoj/phpenv-common-deps-install](https://github.com/rogeriopradoj/phpenv-common-deps-install) : plugin to install common dependencies via `phpenv common-deps-install-*` command
+- [rogeriopradoj/phpenv-update](https://github.com/rogeriopradoj/phpenv-update) : plugin to update CHH/phpenv and all installed plugins via `phpenv update` command
